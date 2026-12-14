@@ -88,6 +88,9 @@
 
         /* Ambient Dynamic Sticky Header */
         #mainHeader {
+            height: 49px;
+            display: flex;
+            align-items: center;
             will-change: background-color, border-color, box-shadow;
             transform: translateZ(0);
             backface-visibility: hidden;
@@ -559,7 +562,7 @@
             background: transparent;
             width: 100%;
             position: relative;
-            padding-top: 64px;
+            padding-top: 49px;
         }
 
         .modal-top-bar {
@@ -567,6 +570,9 @@
             top: 0;
             left: 0;
             right: 0;
+            height: 49px;
+            display: flex;
+            align-items: center;
             z-index: 110;
             will-change: background-color, border-color, box-shadow;
             transform: translateZ(0);
@@ -587,9 +593,10 @@
         .modal-close-btn {
             font-family: 'JetBrains Mono', monospace;
             font-size: 0.6875rem;
+            line-height: 1;
             letter-spacing: 0.08em;
             text-transform: uppercase;
-            padding: 0.4rem 0.85rem;
+            padding: 0.3rem 0.7rem;
             border: 1px solid rgba(255, 255, 255, 0.22);
             border-radius: 8px !important;
             color: #ffffff;
@@ -689,7 +696,7 @@
 
     <!-- STICKY NAVIGATION HEADER -->
     <header id="mainHeader" class="sticky top-0 z-40 border-b border-transparent bg-transparent relative">
-        <div class="site-container mx-auto py-3.5 flex items-center justify-between text-sm">
+        <div class="site-container mx-auto h-full flex items-center justify-between text-sm">
             <div class="flex items-center space-x-3">
                 <a href="#top" class="text-sm font-normal hover:opacity-70 transition-opacity text-white flex items-center">
                     Matthieu Brissette
@@ -791,7 +798,7 @@
 
                     <div class="rocketair-action-bar">
                         <p data-i18n="card_oatfi_desc" class="rocketair-action-text text-zinc-300 max-w-3xl">
-                            <span class="font-bold text-white">FocusVision.</span> Positioning nature as the ultimate luxury through a refined visual identity, packaging, and story-driven website for an ethical Dominican cocoa brand.
+                            <span class="font-bold text-white">FocusVision.</span> Transforming complex video research workflows into an intuitive, scalable product experience.
                         </p>
                         <button type="button" onclick="openCaseStudy('oatfi')" class="rocketair-view-btn self-start sm:self-center shrink-0">
                             <span data-i18n="btn_view_case_study">View case study</span>
@@ -1412,7 +1419,7 @@ h1{position:absolute;z-index:3;left:0;right:0;top:calc(var(--u)*240);text-align:
         <div class="case-study-modal-container">
             <div class="case-study-modal-content" onclick="event.stopPropagation()">
                 <div id="modalTopBar" class="modal-top-bar w-full">
-                    <div class="site-container mx-auto py-3.5 flex items-center justify-between text-sm">
+                    <div class="site-container mx-auto h-full flex items-center justify-between text-sm">
                         <div class="flex items-center space-x-3">
                             <button type="button" onclick="closeCaseStudy()" class="text-sm font-normal hover:opacity-70 transition-opacity text-white flex items-center cursor-pointer">
                                 Matthieu Brissette
@@ -1554,27 +1561,33 @@ h1{position:absolute;z-index:3;left:0;right:0;top:calc(var(--u)*240);text-align:
             <header class="space-y-8">
                 <div>
                     <h1 class="text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-white font-sans">FocusVision</h1>
-                    <span data-i18n="cs_oatfi_badge" class="modal-label-badge">Brand Identity, Packaging &amp; Web Experience</span>
+                    <span data-i18n="cs_oatfi_badge" class="modal-label-badge">Product Redesign, Interaction Design &amp; Design System</span>
                 </div>
 
                 <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 pt-2">
                     <div class="lg:col-span-8 space-y-5 text-base sm:text-lg text-zinc-200 font-normal leading-relaxed">
                         <p data-i18n="cs_oatfi_p1">
-                            FocusVision is a premium cocoa brand from the Dominican Republic built around ethical production and a vertically integrated supply chain. The goal was to position nature as the ultimate luxury, creating a brand that appeals to consumers who value both quality and sustainability.
+                            FocusVision’s Video Insights platform helps researchers turn hours of recorded interviews and focus groups into actionable insights. The platform combines video, transcription and natural language processing, but its complex capabilities needed a clearer and more intuitive interface.
                         </p>
                         <p data-i18n="cs_oatfi_p2">
-                            I helped develop a refined visual identity with elegant typography, earthy colors inspired by the Dominican landscape, and art-directed photography, alongside packaging and an immersive, story-driven website that brings the brand to life through a premium digital experience.
+                            I redesigned the flagship product experience, focusing on making research workflows easier to navigate, information easier to interpret, and key moments easier to find and share.
+                        </p>
+                        <p data-i18n="cs_oatfi_p3">
+                            I worked across product architecture, interaction design and visual direction to organize the experience around the needs of researchers. This included refining how users navigate projects, review transcripts, identify important moments and turn selected passages into shareable clips.
+                        </p>
+                        <p data-i18n="cs_oatfi_p4">
+                            A major part of the work was developing a scalable design system. I defined reusable components and their interaction states, from default and active states to loading and error conditions. This created a more consistent experience while giving developers clearer specifications to work from.
                         </p>
                     </div>
 
                     <div class="lg:col-span-4 space-y-3">
                         <span data-i18n="cs_contributions_label" class="block font-mono text-xs uppercase tracking-wider text-zinc-400 font-semibold">What I delivered</span>
                         <ul class="space-y-2 text-base sm:text-lg font-medium text-white font-sans">
-                            <li data-i18n="cs_oatfi_c1">Brand identity</li>
-                            <li data-i18n="cs_oatfi_c2">Packaging</li>
-                            <li data-i18n="cs_oatfi_c3">Art Direction</li>
-                            <li data-i18n="cs_oatfi_c4">Web Design</li>
-                            <li data-i18n="cs_oatfi_c5">Visual design</li>
+                            <li data-i18n="cs_oatfi_c1">Product Architecture &amp; UX Redesign</li>
+                            <li data-i18n="cs_oatfi_c2">Interaction Design &amp; Visual Direction</li>
+                            <li data-i18n="cs_oatfi_c3">Transcript &amp; Video Clip Workflows</li>
+                            <li data-i18n="cs_oatfi_c4">Scalable Component Design System</li>
+                            <li data-i18n="cs_oatfi_c5">Developer UI Specifications</li>
                         </ul>
                     </div>
                 </div>
